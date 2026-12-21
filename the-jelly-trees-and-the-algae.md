@@ -53,11 +53,33 @@ The Great Tumor adds that the first multicellular eukaryote was an undifferentia
 
 *Added later on 20 December 2026, in my own words:* "I don't know how long the Great Flourishing happened, but while it did, two things happened: the tumor grew, and so did the eaters. At a point, things got crowded, which the eaters were growing faster than the tumor, then we'd see split off colonies." In standard terms: the first lineage and the prokaryotes feeding on it both increased; the prokaryotes increased faster; and the crowding that followed is when prokaryotic consortia colonised fragments of the first lineage and founded the derived ones.
 
+*Added later on 20 December 2026, in my own words, on what descends from what:* "So keep in mind what I consider 'descendants' are the bacterial colonies, with all complex life coming [from] the Great Tumor. So, yes, I think all jellies came from the jelly trees. I think this was the first major split of the Great Tumor, the jelly trees and the algae, so any further complex life would descend from one of those two."
+
+### The date of the split
+
+*The author, 20 December 2026:* "Yes, the famine works for the split, both algae and the jelly trees."
+
+*The window below is Claude's, from published dates. The author has adopted the famine as the date of the split. It is a proposal, not a finding.* On the author's model one crowding event causes both splits, so the Jelly Trees must appear when the algae do.
+
+| Marker | Date, billion years ago | Source |
+|---|---|---|
+| The Gabon organism, the candidate for the first lineage | 2.1 | The Great Tumor |
+| Plastid lineage splits from its nearest cyanobacterial relative | about 2.1 | Sánchez-Baracaldo et al. 2017 |
+| **Primary production falls by more than 80%: the "famine"** | **about 2.02** | **[Hodgskiss et al. 2019](https://doi.org/10.1073/pnas.1900325116)** |
+| Common ancestor of all algae | about 1.9 | Sánchez-Baracaldo et al. 2017 |
+| Oldest fossils read as many-celled and photosynthetic | 1.63 | Miao et al. 2024 |
+| Oldest probable red algae | 1.6 | Bengtson et al. 2017 |
+| The author's Jelly Tree candidate, the Gaoyuzhuang blades | 1.56 | Zhu et al. 2016 |
+
+The Jelly Trees must therefore appear between about 2.1 and about 1.6 billion years ago, and close to 2.0 if the famine is the split. The authors of the famine paper attribute it to nutrient supply, not to anything in this conjecture. Genetic dates of this age carry errors of hundreds of millions of years.
+
 ### Claude's pushback
 
 The claim has three parts that can fail separately, and the sections below take them one at a time: that the algae began on a fragment of a multicellular body (section 3), that a second lineage absorbed its food on the deep sea floor (section 4), and that bacteria founded and shaped both (section 5).
 
 One general difficulty comes first. Multicellular life is thought to have arisen many times, separately, in different groups ([Rokas 2008](https://doi.org/10.1146/annurev.genet.42.110807.091513)). The first posting of the Great Tumor paper took that as an objection to a single first body. Here it matters more, because this paper says two living kinds of body descend from one earlier body. The earliest branches of the algae are single cells, and on the standard reading the many-celled red and green seaweeds each built their bodies independently from single-celled ancestors.
+
+*Added 20 December 2026, on the author's statement about descent.* If every later complex organism descends from one of these two lineages, then animals and fungi descend from the Jelly Trees. The nearest known relatives of animals are single cells, which I state from general knowledge. On the author's account those relatives must once have been part of a body and gone back to living as single cells, or the bacteria and their hosts have different family trees. The author counts descent through the bacteria, so the second is open to him, and it is a prediction: the inherited bacteria of animals and of algae should trace to consortia that parted about 2.0 billion years ago.
 
 ### Leonhard's response
 
@@ -157,12 +179,16 @@ The author's candidate, the Gaoyuzhuang blades, could be tested directly, and se
 
 **Each lineage was founded by a prokaryotic consortium that colonised a fragment of the aggregate, and shaped it to its own environment.**
 
+*Added later on 20 December 2026, in my own words, on the stinger:* "I explained my view of the stinger as a no-brainer way to dump waste, likely away from the rest of the jelly trees, then intentionally used to harm them as the crowding and fight for resources got worse. So [the] stinger would be bacterial." My earlier statements on this are in [The Great Tumor](https://github.com/rdleonhard/great-tumor/blob/main/the-great-tumor.md), section 6.
+
 ### What has been published about it
 
 *This summary is Claude's, from the papers cited.*
 
 - **A seaweed without its bacteria loses its shape.** Green seaweeds of the sea-lettuce group "lose their natural morphology" when grown free of bacteria "and adopt an unusual form instead". A single compound from a bacterium living on the seaweed "induces normal germination and morphogenesis" ([Matsuo et al. 2005](https://doi.org/10.1126/science.1105486)).
 - **Algae depend on bacteria for a vitamin.** Of 326 algal species surveyed, 171 need vitamin B12 from outside, and "the source of cobalamin seems to be bacteria" ([Croft et al. 2005](https://doi.org/10.1038/nature04056)).
+- **Bacterial toxin genes have moved into eukaryotes, repeatedly.** Genes for pore-forming toxins of the aerolysin family show "at least six independent transfer events between distantly related phyla". The authors propose such genes are kept after transfer "from commensal or pathogenic organism to its host" when they are at once useful, "as in the case of pore-forming toxins which can be utilized in multicellular organisms for defense and predation" ([Moran et al. 2012](https://doi.org/10.1093/molbev/mss089)).
+- **A paper on the stinging cells of jellyfish and their relatives.** Its title is "Horizontal gene transfer and the evolution of cnidarian stinging cells" ([Denker et al. 2008](https://doi.org/10.1016/j.cub.2008.07.031)). PubMed holds no abstract for it and Claude could not open the full text on 20 December 2026, so what it reports is not summarised here.
 - **A living aggregate that carries its bacteria.** Some strains of social amoeba carry bacteria through the spore stage and seed them at the new site ([Brock et al. 2011](https://doi.org/10.1038/nature09668)).
 
 ### Claude's pushback
@@ -170,6 +196,8 @@ The author's candidate, the Gaoyuzhuang blades, could be tested directly, and se
 The sea-lettuce result is the closest thing in the literature to the author's picture. A many-celled alga, deprived of its bacteria, grows as a mass without its normal form, and a bacterial signal restores the form. That is published, repeatable and not in dispute.
 
 What it shows is that one living seaweed depends on bacterial signals to develop. It does not show that bacteria founded the lineage, and it does not hold for every alga. Some many-celled green algae are routinely grown free of bacteria in laboratories and develop normally; I state that from general knowledge and it should be checked. Dependence on a neighbour's signal can also arise late, when a signal that was always present becomes one the organism comes to rely on. To support the claim, the dependence would have to be old and general, and section 6 turns that into a test.
+
+*Added 20 December 2026, on the stinger.* The toxin paper supports one half of the author's statement: toxins of bacterial origin do end up in the weapons of many-celled organisms, and its authors propose the same route he does, from a resident microbe to its host. It says nothing about waste becoming a weapon, and nothing about when. The stinging-cell paper may bear on it more directly and needs to be read in full first.
 
 ### Leonhard's response
 
@@ -224,6 +252,7 @@ I use these terms in my own notes. I record them here with the date, 20 December
 - That molecular clock dates of this age vary by hundreds of millions of years between studies (section 3).
 - That fungi feed by absorption (section 4).
 - That some many-celled green algae develop normally when grown free of bacteria (section 5).
+- That the nearest known relatives of animals are single-celled (section 2).
 
 ## How this was made
 
@@ -235,9 +264,12 @@ The claims are the author's. Claude, Anthropic's AI model, wrote the sections he
 - Bengtson S, Rasmussen B, Ivarsson M, Muhling J et al. (2017b). *Nature Ecology & Evolution* 1(6): 141. [10.1038/s41559-017-0141](https://doi.org/10.1038/s41559-017-0141)
 - Brock DA, Douglas TE, Queller DC, Strassmann JE (2011). *Nature* 469: 393–396. [10.1038/nature09668](https://doi.org/10.1038/nature09668)
 - Croft MT, Lawrence AD, Raux-Deery E, Warren MJ, Smith AG (2005). *Nature* 438: 90–93. [10.1038/nature04056](https://doi.org/10.1038/nature04056)
+- Denker E, Bapteste E, Le Guyader H, Manuel M, Rabet N (2008). *Current Biology* 18(18): R858–R859. [10.1016/j.cub.2008.07.031](https://doi.org/10.1016/j.cub.2008.07.031). Cited by title only; not read.
+- Hodgskiss MSW et al. (2019). *PNAS* 116(35): 17207–17212. [10.1073/pnas.1900325116](https://doi.org/10.1073/pnas.1900325116)
 - Laflamme M, Xiao S, Kowalewski M (2009). *PNAS* 106(34): 14438–14443. [10.1073/pnas.0904836106](https://doi.org/10.1073/pnas.0904836106)
 - Matsuo Y, Imagawa H, Nishizawa M, Shizuri Y (2005). *Science* 307(5715): 1598. [10.1126/science.1105486](https://doi.org/10.1126/science.1105486)
 - Miao L et al. (2024). *Science Advances*. [10.1126/sciadv.adk3208](https://doi.org/10.1126/sciadv.adk3208)
+- Moran Y, Fredman D, Szczesny P, Grynberg M, Technau U (2012). *Molecular Biology and Evolution* 29(9): 2223–2230. [10.1093/molbev/mss089](https://doi.org/10.1093/molbev/mss089)
 - Ponce-Toledo RI et al. (2017). *Current Biology* 27(3): 386–391. [10.1016/j.cub.2016.11.056](https://doi.org/10.1016/j.cub.2016.11.056)
 - Rokas A (2008). *Annual Review of Genetics* 42: 235–251. [10.1146/annurev.genet.42.110807.091513](https://doi.org/10.1146/annurev.genet.42.110807.091513)
 - Sánchez-Baracaldo P, Raven JA, Pisani D, Knoll AH (2017). *PNAS* 114(37): E7737–E7745. [10.1073/pnas.1620089114](https://doi.org/10.1073/pnas.1620089114)
