@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this paper, please cite it as below."
+title: "The Jelly Trees and the Algae: A conjecture that two lineages descended from the first multicellular eukaryote, each founded by prokaryotes that colonised a fragment of it"
+type: dataset
+authors:
+  - family-names: Leonhard
+    given-names: Robert Donald
+date-released: 2026-12-20
+url: "https://github.com/rdleonhard/jelly-trees"
+repository-code: "https://github.com/rdleonhard/jelly-trees"
+abstract: "A working paper stating an untested conjecture, resting on the Ghostwriter conjecture and on The Great Tumor: that two lineages derived from the first multicellular eukaryote, each founded by a prokaryotic consortium that colonised a fragment of it, one benthic and osmotrophic and one that acquired a cyanobacterial endosymbiont and gave rise to the algae. It sets the claim against published dates for the origin of plastids and against candidate fossils, and proposes growing multicellular algae free of bacteria as a test. Each claim is printed with an objection beside it."
+keywords:
+  - evolutionary biology
+  - algae
+  - plastid origin
+  - osmotrophy
+  - Proterozoic
+  - symbiosis
+  - conjecture
+  - open science
+preferred-citation:
+  type: unpublished
+  title: "The Jelly Trees and the Algae: A conjecture that two lineages descended from the first multicellular eukaryote, each founded by prokaryotes that colonised a fragment of it"
+  authors:
+    - family-names: Leonhard
+      given-names: Robert Donald
+  year: 2026
+  month: 12
+  url: "https://github.com/rdleonhard/jelly-trees"
+  notes: "Working draft, 20 December 2026"
