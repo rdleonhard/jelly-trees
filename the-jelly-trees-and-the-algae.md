@@ -51,6 +51,8 @@ The Great Tumor adds that the first multicellular eukaryote was an undifferentia
 
 **Different prokaryotes shaped their piece of the first lineage to their own environment.** The adaptations happened as colonies of prokaryotes broke off their own pieces.
 
+*Added later on 20 December 2026, in my own words:* "I don't know how long the Great Flourishing happened, but while it did, two things happened: the tumor grew, and so did the eaters. At a point, things got crowded, which the eaters were growing faster than the tumor, then we'd see split off colonies." In standard terms: the first lineage and the prokaryotes feeding on it both increased; the prokaryotes increased faster; and the crowding that followed is when prokaryotic consortia colonised fragments of the first lineage and founded the derived ones.
+
 ### Claude's pushback
 
 The claim has three parts that can fail separately, and the sections below take them one at a time: that the algae began on a fragment of a multicellular body (section 3), that a second lineage absorbed its food on the deep sea floor (section 4), and that bacteria founded and shaped both (section 5).
@@ -143,7 +145,9 @@ The author's candidate, the Gaoyuzhuang blades, could be tested directly, and se
 
 ### Leonhard's response
 
-*[Not yet written.]*
+*On the 2.4-billion-year-old filaments, 20 December 2026, in my own words:* "They aren't fungi. IDK what they'd be, but I'm just gonna chalk it up to not them. I don't feel the need to explain it either. I don't think it's that important to my conjecture (unless the claim that it's fungi and proven to be)."
+
+*[The rest is not yet written.]*
 
 ---
 
@@ -182,6 +186,8 @@ What it shows is that one living seaweed depends on bacterial signals to develop
 **Test 3†. The order of the dates.** As the dates firm up, the origin of the plastid lineage and the first sea-floor absorbers should both fall after the first many-celled eukaryote, and never before it. *Counts against it:* either one shown to be clearly older. The 2.4-billion-year-old filaments are the case to watch.
 
 **Test 4†. The host of the first plastid.** *Prediction:* the earliest members of the algal lineage were many-celled, or descend from a many-celled ancestor. *Counts against it:* firm evidence that the ancestor of all algae was a single free-living cell, which is the current reading.
+
+**On method, the author, 20 December 2026:** "I'd think we'd have to prove it through jelly adaptions being derived from bacteria, if they wouldn't leave behind a traceable record."
 
 ### Claude's pushback
 
