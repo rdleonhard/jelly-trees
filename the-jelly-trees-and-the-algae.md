@@ -25,7 +25,7 @@ I set out the history of complex life as a sequence of six stages. This paper is
 | 3 | The first multicellular eukaryote | [The Great Tumor](https://github.com/rdleonhard/great-tumor) |
 | 4 | Prokaryotes expand and adapt on the new food source | [The Great Flourishing](https://github.com/rdleonhard/great-flourishing) |
 | **5** | **Two lineages break off the first one** | **This paper** |
-| 6 | Red algae become a universal pressure: an explosion of adaptations, two freezes, and the death of the first lineage | [The Red Dread](https://github.com/rdleonhard/red-dread) |
+| 6 | Red algae become a universal pressure: an explosion of adaptations, two freezes (the Cryogenian glaciations), and the death of the first lineage | [The Red Dread](https://github.com/rdleonhard/red-dread) |
 
 ---
 
@@ -120,7 +120,7 @@ The date also has wide error bars. Molecular clock estimates this old shift by h
 
 - **The Gaoyuzhuang blades.** Decimetre-scale, many-celled organisms about 1.56 billion years old. Their describers read them as most likely photosynthetic ([Zhu et al. 2016](https://doi.org/10.1038/ncomms11500)).
 - **Large bodies that absorbed their food did exist, much later.** The frond-shaped organisms of the late Ediacaran, 575 to 542 million years ago, lived on the sea floor below the reach of light and had no mouths. Their branching gave them a ratio of surface to volume "comparable to those observed in modern osmotrophic bacteria", which makes feeding by absorption feasible ([Laflamme, Xiao & Kowalewski 2009](https://doi.org/10.1073/pnas.0904836106)). How they fed "remain[s] debated", and the paper argues that absorption was possible, not that it happened.
-- **An older absorber, deep in rock.** Branching filaments that form "mycelium-like structures" occur in cavities of 2.4-billion-year-old sea-floor basalt, and are "indistinguishable" from fossils attributed to fungi in younger rocks ([Bengtson et al. 2017b](https://doi.org/10.1038/s41559-017-0141)). Fungi feed by absorption. These fossils are older than the Gabon beds by 300 million years.
+- **An older absorber, deep in rock.** Branching filaments that form "mycelium-like structures" occur in gas bubbles and cracks of 2.4-billion-year-old basalt from the Ongeluk Formation of South Africa, lava that erupted under the sea, and are "indistinguishable" from fossils attributed to fungi in younger rocks ([Bengtson et al. 2017b](https://doi.org/10.1038/s41559-017-0141)). Fungi feed by absorption. These fossils are older than the Gabon beds by 300 million years. The authors do not say the filaments are fungi: they say the fossils are either "an unknown branch of fungus-like organisms" or evidence that fungi are far older than thought.
 
 ### How the predictions land
 
