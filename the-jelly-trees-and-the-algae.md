@@ -54,7 +54,7 @@ The Great Tumor adds that the first multicellular eukaryote was an undifferentia
 
 *Added later on 20 December 2026, in my own words:* "I don't know how long the Great Flourishing happened, but while it did, two things happened: the tumor grew, and so did the eaters. At a point, things got crowded, which the eaters were growing faster than the tumor, then we'd see split off colonies." In standard terms: the first lineage and the prokaryotes feeding on it both increased; the prokaryotes increased faster; and the crowding that followed is when prokaryotic consortia colonised fragments of the first lineage and founded the derived ones.
 
-*Added later on 20 December 2026, in my own words, on what descends from what:* "So keep in mind what I consider 'descendants' are the bacterial colonies, with all complex life coming [from] the Great Tumor. So, yes, I think all jellies came from the jelly trees. I think this was the first major split of the Great Tumor, the jelly trees and the algae, so any further complex life would descend from one of those two."
+*Added later on 20 December 2026, in my own words, on what descends from what:* "So keep in mind what I consider 'descendants' are the bacterial colonies, with all complex life coming from the Great Tumor. So, yes, I think all jellies came from the jelly trees. I think this was the first major split of the Great Tumor, the jelly trees and the algae, so any further complex life would descend from one of those two."
 
 ### The date of the split
 
@@ -180,7 +180,7 @@ The author's candidate, the Gaoyuzhuang blades, could be tested directly, and se
 
 **Each lineage was founded by a prokaryotic consortium that colonised a fragment of the aggregate, and shaped it to its own environment.**
 
-*Added later on 20 December 2026, in my own words, on the stinger:* "I explained my view of the stinger as a no-brainer way to dump waste, likely away from the rest of the jelly trees, then intentionally used to harm them as the crowding and fight for resources got worse. So [the] stinger would be bacterial." My earlier statements on this are in [The Great Tumor](https://github.com/rdleonhard/great-tumor/blob/main/the-great-tumor.md), section 6.
+*Added later on 20 December 2026, in my own words, on the stinger:* "I explained my view of the stinger as a no-brainer way to dump waste, likely away from the rest of the jelly trees, then intentionally used to harm them as the crowding and fight for resources got worse. So the stinger would be bacterial." My earlier statements on this are in [The Great Tumor](https://github.com/rdleonhard/great-tumor/blob/main/the-great-tumor.md), section 6.
 
 ### What has been published about it
 
